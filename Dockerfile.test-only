@@ -1,4 +1,4 @@
-FROM amazoncorretto:11
+FROM amazoncorretto:11@sha256:5c88516062dd7dcee8e56e17e32d3331869dba5be13c8d789dc009eebf5f4f42
 
 RUN yum update -y --security
 RUN mkdir /app
